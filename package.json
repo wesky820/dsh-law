@@ -1,0 +1,58 @@
+{
+  "name": "dsh-lawbench",
+  "version": "0.5.0",
+  "description": "深法 DSH 法律工作台：原生法律模式、可调分栏、Remote 配对、四套法律主题、案件看板与日程期限",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "lawbench": "server/cli.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "start": "node server/cli.js",
+    "dev": "node --watch server/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek",
+    "legal",
+    "law",
+    "workbench",
+    "kanban",
+    "法律",
+    "工作台",
+    "看板"
+  ],
+  "files": [
+    "lib",
+    "server",
+    "public",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wesky820/dsh-law.git"
+  },
+  "homepage": "https://github.com/wesky820/dsh-law#readme",
+  "bugs": {
+    "url": "https://github.com/wesky820/dsh-law/issues"
+  }
+}
